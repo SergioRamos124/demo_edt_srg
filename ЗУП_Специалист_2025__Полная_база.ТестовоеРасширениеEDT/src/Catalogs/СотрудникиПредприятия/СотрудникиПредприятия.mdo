@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="49220064-6f83-4aaa-b02d-5cbcf9f61142">
+  <producedTypes>
+    <objectType typeId="32960143-7e5e-421c-8201-98087ff5e4fc" valueTypeId="b4bd3382-20d3-43e1-8aa1-0779c47879dd"/>
+    <refType typeId="b7304538-d487-429a-aa4e-068349fbc4d2" valueTypeId="8a7f46fe-817f-4599-9955-bd94bc3c9e42"/>
+    <selectionType typeId="618cc738-fd9b-4837-8d8d-3e21a16abdb8" valueTypeId="0fa2499b-98ea-4bda-a87f-285134f09ae8"/>
+    <listType typeId="0493e11a-6f84-4516-ba35-b5fceefd975c" valueTypeId="bbaaa8d4-e360-473d-a9a8-5a75e066ca10"/>
+    <managerType typeId="6549d974-200d-4d4c-b905-2a38d7786f27" valueTypeId="89b90390-3d01-4b85-934f-b50dd580dcb1"/>
+  </producedTypes>
+  <name>СотрудникиПредприятия</name>
+  <synonym>
+    <key>ru</key>
+    <value>Сотрудники предприятия</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.СотрудникиПредприятия.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.СотрудникиПредприятия.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <defaultObjectForm>Catalog.СотрудникиПредприятия.Form.ФормаЭлемента</defaultObjectForm>
+  <defaultListForm>Catalog.СотрудникиПредприятия.Form.ФормаСписка</defaultListForm>
+  <attributes uuid="13fb7f29-c5d9-4741-a446-e40642bd4017">
+    <name>Имя</name>
+    <synonym>
+      <key>ru</key>
+      <value>Имя</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>50</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="37269ce8-a0ed-4001-a82e-da953363cbd6">
+    <name>Фамилия</name>
+    <synonym>
+      <key>ru</key>
+      <value>Фамилия</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>50</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="95958a71-883d-47a2-a54a-6bc3f7d58099">
+    <name>Отчество</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отчество</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>50</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="82ab27d5-d079-4e5a-8ae8-aa27615ec59d">
+    <name>ФормаЭлемента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма элемента</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="847fba75-37e4-440f-91da-008274ed0980">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:Catalog>
